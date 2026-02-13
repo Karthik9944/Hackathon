@@ -1,0 +1,8 @@
+{
+  "name": "AquaVigil AI",
+  "description": "A comprehensive environmental health ecosystem designed to bridge the 'Data Gap' in water crisis zones through AI-driven vision analysis, smart test strip reading, and medical correlation mapping.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
