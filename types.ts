@@ -51,3 +51,10 @@ export interface IoTNode {
     dissolvedOxygen: number;
   };
 }
+
+export interface ImpactMetric {
+  label: string;
+  value: string;
+  change: string;
+  description: string;
+}
